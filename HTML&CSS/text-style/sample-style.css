@@ -83,4 +83,19 @@ body {
   font-size: 15px;
   font-weight: 1000;
   letter-spacing: 0.04em;
+
+  .red {
+    background-color: red;
+  }
+
+  .blue {
+    background-color: blue;
+  }
+
+  .buttons {
+    display: inline-block;
+    margin: 20px;
+    width: 400px;
+    height: 300px;
+  }
 }

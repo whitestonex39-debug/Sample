@@ -1,11 +1,19 @@
 .container {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  min-height: 100vh;
-  gap: 20px;
+  width: 100vh;
+  height: 100vh;
 }
 
 .container div {
-  background-color: red;
+  background-color: blue;
+  margin: 10px;
+}
+
+#A {
+  width: 100px;
+  height: 100px;
+}
+
+#B {
+  width: 100%;
+  height: 50%;
 }

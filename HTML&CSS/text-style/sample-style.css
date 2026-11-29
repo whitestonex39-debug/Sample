@@ -33,6 +33,24 @@ a {
   color: inherit;
 }
 
+/*未訪問*/
+a:link {
+  color: blue;
+}
+
+/*訪問済み*/
+a:visited {
+  color: red;
+}
+
+a:hover {
+  color: green;
+}
+
+a:active {
+  color: aqua;
+}
+
 /*画像のはみ出しを防ぐ*/
 img {
   max-width: 100%;
@@ -55,6 +73,7 @@ textarea:focus {
 }
 
 body {
+  color: rgb(66, 63, 63);
   min-height: 100%;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
   font-size: 15px;

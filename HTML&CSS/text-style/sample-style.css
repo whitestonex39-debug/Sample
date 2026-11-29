@@ -51,6 +51,10 @@ a:active {
   color: aqua;
 }
 
+.image {
+  width: 300px;
+}
+
 /*画像のはみ出しを防ぐ*/
 img {
   max-width: 100%;

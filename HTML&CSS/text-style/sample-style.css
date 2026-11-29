@@ -1,0 +1,63 @@
+* {
+  /*余白リセット*/
+  margin: 0;
+  padding: 0;
+}
+/*box-sizingを統一*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*見出し・文章の文字サイズや太さを統一*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*リストのマーカーを削除*/
+ul,
+ol {
+  list-style: none;
+}
+
+/*リンクの装飾を削除*/
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/*画像のはみ出しを防ぐ*/
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/*フォーム要素のフォントを統一*/
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/*フォーカス時のスタイル*/
+button:focus,
+textarea:focus {
+  outline: 3px solid #743b29;
+  outline-offset: 2px;
+}
+
+body {
+  min-height: 100%;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-size: 15px;
+  font-weight: 1000;
+  letter-spacing: 0.04em;
+}

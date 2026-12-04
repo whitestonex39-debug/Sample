@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { ParentComponent } from './parent/parent.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, ParentComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss',
   standalone: true,
@@ -11,6 +12,8 @@ import { RouterOutlet } from '@angular/router';
 export class App {
   num = 10;
   constructor() {
-    console.log(this.num + ' is the number');
+    setTimeout(() => {
+      this.num = 20;
+    }, 5000);
   }
 }

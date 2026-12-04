@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, AfterContentChecked } from '@angular/core';
 import { ChildComponent } from '../child/child.component';
 
 @Component({
@@ -8,4 +8,10 @@ import { ChildComponent } from '../child/child.component';
   styleUrl: './parent.component.scss',
   standalone: true,
 })
-export class ParentComponent {}
+export class ParentComponent implements AfterContentChecked {
+  count = 0;
+
+  ngAfterContentChecked(): void {
+    console.log('ngAfterContentChecked called');
+  }
+}

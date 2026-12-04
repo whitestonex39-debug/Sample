@@ -8,10 +8,4 @@ import { ChildComponent } from '../child/child.component';
   styleUrl: './parent.component.scss',
   standalone: true,
 })
-export class ParentComponent {
-  userName = '田中';
-
-  changeName() {
-    this.userName = '佐藤';
-  }
-}
+export class ParentComponent {}

@@ -1,3 +1,7 @@
-<h1>{{ num }}</h1>
-<app-parent></app-parent>
+<div class="DoCheckArea">
+  <p>{{ this.count }}</p>
+
+  <button (click)="incrementCount()">カウントを増やす</button>
+</div>
+
 <router-outlet />

@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, DoCheck } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { ParentComponent } from './parent/parent.component';
 
@@ -9,11 +9,14 @@ import { ParentComponent } from './parent/parent.component';
   styleUrl: './app.scss',
   standalone: true,
 })
-export class App {
-  num = 10;
-  constructor() {
-    setTimeout(() => {
-      this.num = 20;
-    }, 5000);
+export class App implements DoCheck {
+  count = 0;
+
+  ngDoCheck(): void {
+    console.log('ngDoCheck called');
+  }
+
+  incrementCount() {
+    this.count++;
   }
 }

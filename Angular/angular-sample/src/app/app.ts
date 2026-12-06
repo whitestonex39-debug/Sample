@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ElementRef, ViewChild } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { ParentComponent } from './parent/parent.component';
 
@@ -9,4 +9,15 @@ import { ParentComponent } from './parent/parent.component';
   styleUrl: './app.scss',
   standalone: true,
 })
-export class App {}
+export class App {
+  @ViewChild('nameInput')
+  input!: ElementRef<HTMLInputElement>;
+
+  ngAfterViewInit() {
+    this.input.nativeElement.focus();
+  }
+
+  onInput() {
+    console.log(this.input.nativeElement.value);
+  }
+}
